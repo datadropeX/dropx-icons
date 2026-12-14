@@ -1,0 +1,29 @@
+/* DropX Icons motion. The React package injects this for you; import
+   "dropx-icons/styles.css" yourself when you use the plain SVG files. */
+.dx-icon{display:inline-block;vertical-align:middle;flex-shrink:0;overflow:visible;transform-box:fill-box;transform-origin:center}
+.dx-animate:hover,.dx-trigger:hover .dx-animate,.dx-trigger:focus-visible .dx-animate,.dx-animate.dx-loop{animation-duration:.7s;animation-timing-function:cubic-bezier(.34,1.56,.64,1);animation-fill-mode:both}
+.dx-animate.dx-loop{animation-duration:1.6s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.dx-animate.dx-m-pop:hover,.dx-trigger:hover .dx-animate.dx-m-pop,.dx-trigger:focus-visible .dx-animate.dx-m-pop,.dx-loop.dx-m-pop{animation-name:dx-pop}
+.dx-animate.dx-m-spin:hover,.dx-trigger:hover .dx-animate.dx-m-spin,.dx-trigger:focus-visible .dx-animate.dx-m-spin,.dx-loop.dx-m-spin{animation-name:dx-spin;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+.dx-loop.dx-m-spin{animation-timing-function:linear}
+.dx-animate.dx-m-wiggle:hover,.dx-trigger:hover .dx-animate.dx-m-wiggle,.dx-trigger:focus-visible .dx-animate.dx-m-wiggle,.dx-loop.dx-m-wiggle{animation-name:dx-wiggle}
+.dx-animate.dx-m-pulse:hover,.dx-trigger:hover .dx-animate.dx-m-pulse,.dx-trigger:focus-visible .dx-animate.dx-m-pulse,.dx-loop.dx-m-pulse{animation-name:dx-pulse}
+.dx-animate.dx-m-grow:hover,.dx-trigger:hover .dx-animate.dx-m-grow,.dx-trigger:focus-visible .dx-animate.dx-m-grow,.dx-loop.dx-m-grow{animation-name:dx-grow;transform-origin:bottom}
+.dx-animate.dx-m-draw:hover,.dx-trigger:hover .dx-animate.dx-m-draw,.dx-trigger:focus-visible .dx-animate.dx-m-draw,.dx-loop.dx-m-draw{animation-name:dx-draw;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+.dx-animate.dx-m-twinkle:hover,.dx-trigger:hover .dx-animate.dx-m-twinkle,.dx-trigger:focus-visible .dx-animate.dx-m-twinkle,.dx-loop.dx-m-twinkle{animation-name:dx-twinkle}
+.dx-animate.dx-m-nudge-l:hover,.dx-trigger:hover .dx-animate.dx-m-nudge-l,.dx-trigger:focus-visible .dx-animate.dx-m-nudge-l,.dx-loop.dx-m-nudge-l{animation-name:dx-nudge;--dx-x:-3px;--dx-y:0px}
+.dx-animate.dx-m-nudge-r:hover,.dx-trigger:hover .dx-animate.dx-m-nudge-r,.dx-trigger:focus-visible .dx-animate.dx-m-nudge-r,.dx-loop.dx-m-nudge-r{animation-name:dx-nudge;--dx-x:3px;--dx-y:0px}
+.dx-animate.dx-m-nudge-u:hover,.dx-trigger:hover .dx-animate.dx-m-nudge-u,.dx-trigger:focus-visible .dx-animate.dx-m-nudge-u,.dx-loop.dx-m-nudge-u{animation-name:dx-nudge;--dx-x:0px;--dx-y:-3px}
+.dx-animate.dx-m-nudge-d:hover,.dx-trigger:hover .dx-animate.dx-m-nudge-d,.dx-trigger:focus-visible .dx-animate.dx-m-nudge-d,.dx-loop.dx-m-nudge-d{animation-name:dx-nudge;--dx-x:0px;--dx-y:3px}
+.dx-animate.dx-m-nudge-ur:hover,.dx-trigger:hover .dx-animate.dx-m-nudge-ur,.dx-trigger:focus-visible .dx-animate.dx-m-nudge-ur,.dx-loop.dx-m-nudge-ur{animation-name:dx-nudge;--dx-x:2.5px;--dx-y:-2.5px}
+.dx-animate.dx-m-nudge-dl:hover,.dx-trigger:hover .dx-animate.dx-m-nudge-dl,.dx-trigger:focus-visible .dx-animate.dx-m-nudge-dl,.dx-loop.dx-m-nudge-dl{animation-name:dx-nudge;--dx-x:-2.5px;--dx-y:2.5px}
+.dx-animate.dx-m-nudge-dr:hover,.dx-trigger:hover .dx-animate.dx-m-nudge-dr,.dx-trigger:focus-visible .dx-animate.dx-m-nudge-dr,.dx-loop.dx-m-nudge-dr{animation-name:dx-nudge;--dx-x:2.5px;--dx-y:2.5px}
+@keyframes dx-pop{0%{transform:scale(1)}40%{transform:scale(1.18)}100%{transform:scale(1)}}
+@keyframes dx-spin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+@keyframes dx-wiggle{0%,100%{transform:rotate(0)}20%{transform:rotate(-12deg)}45%{transform:rotate(10deg)}70%{transform:rotate(-5deg)}85%{transform:rotate(2deg)}}
+@keyframes dx-pulse{0%,100%{transform:scale(1)}25%{transform:scale(1.15)}50%{transform:scale(.97)}75%{transform:scale(1.08)}}
+@keyframes dx-grow{0%{transform:scaleY(1)}35%{transform:scaleY(.7)}100%{transform:scaleY(1)}}
+@keyframes dx-draw{0%{clip-path:inset(0 100% 0 0)}100%{clip-path:inset(0 0 0 0)}}
+@keyframes dx-twinkle{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.85) rotate(-10deg)}65%{transform:scale(1.15) rotate(8deg)}}
+@keyframes dx-nudge{0%,100%{transform:translate(0,0)}45%{transform:translate(var(--dx-x),var(--dx-y))}}
+@media (prefers-reduced-motion:reduce){.dx-icon{animation:none!important}}

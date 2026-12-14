@@ -1,0 +1,5972 @@
+{
+  "version": 1,
+  "count": 500,
+  "styles": [
+    "outline",
+    "solid",
+    "duotone"
+  ],
+  "categories": [
+    {
+      "id": "ui",
+      "name": "UI and layout",
+      "count": 64
+    },
+    {
+      "id": "dashboard",
+      "name": "SaaS and analytics",
+      "count": 54
+    },
+    {
+      "id": "ai",
+      "name": "AI and automation",
+      "count": 60
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-commerce",
+      "count": 64
+    },
+    {
+      "id": "payment-delivery",
+      "name": "Local payment and delivery",
+      "count": 30
+    },
+    {
+      "id": "users",
+      "name": "Users and security",
+      "count": 32
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "count": 30
+    },
+    {
+      "id": "files",
+      "name": "Files and media",
+      "count": 30
+    },
+    {
+      "id": "developer",
+      "name": "Developer and SEO tech",
+      "count": 54
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing and SEO",
+      "count": 36
+    },
+    {
+      "id": "status",
+      "name": "Status and settings",
+      "count": 16
+    },
+    {
+      "id": "media",
+      "name": "Editor and media",
+      "count": 30
+    }
+  ],
+  "icons": [
+    {
+      "name": "home",
+      "component": "Home",
+      "category": "ui",
+      "tags": [
+        "house",
+        "start",
+        "main"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "menu",
+      "component": "Menu",
+      "category": "ui",
+      "tags": [
+        "hamburger",
+        "bars",
+        "navigation"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "close",
+      "component": "Close",
+      "category": "ui",
+      "tags": [
+        "x",
+        "cancel",
+        "dismiss",
+        "remove"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "search",
+      "component": "Search",
+      "category": "ui",
+      "tags": [
+        "find",
+        "magnifier",
+        "lookup"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "arrow-left",
+      "component": "ArrowLeft",
+      "category": "ui",
+      "tags": [
+        "back",
+        "previous"
+      ],
+      "motion": "nudge-l"
+    },
+    {
+      "name": "arrow-right",
+      "component": "ArrowRight",
+      "category": "ui",
+      "tags": [
+        "next",
+        "forward"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "arrow-up",
+      "component": "ArrowUp",
+      "category": "ui",
+      "tags": [
+        "up",
+        "top"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "arrow-down",
+      "component": "ArrowDown",
+      "category": "ui",
+      "tags": [
+        "down",
+        "bottom"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "chevron-left",
+      "component": "ChevronLeft",
+      "category": "ui",
+      "tags": [
+        "back",
+        "previous"
+      ],
+      "motion": "nudge-l"
+    },
+    {
+      "name": "chevron-right",
+      "component": "ChevronRight",
+      "category": "ui",
+      "tags": [
+        "next",
+        "forward"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "chevron-up",
+      "component": "ChevronUp",
+      "category": "ui",
+      "tags": [
+        "up",
+        "collapse"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "chevron-down",
+      "component": "ChevronDown",
+      "category": "ui",
+      "tags": [
+        "down",
+        "expand"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "external-link",
+      "component": "ExternalLink",
+      "category": "ui",
+      "tags": [
+        "open",
+        "new",
+        "tab",
+        "outside"
+      ],
+      "motion": "nudge-ur"
+    },
+    {
+      "name": "more-horizontal",
+      "component": "MoreHorizontal",
+      "category": "ui",
+      "tags": [
+        "dots",
+        "options",
+        "ellipsis"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "more-vertical",
+      "component": "MoreVertical",
+      "category": "ui",
+      "tags": [
+        "dots",
+        "options",
+        "kebab"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "plus",
+      "component": "Plus",
+      "category": "ui",
+      "tags": [
+        "add",
+        "new",
+        "create"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "minus",
+      "component": "Minus",
+      "category": "ui",
+      "tags": [
+        "remove",
+        "subtract"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "check",
+      "component": "Check",
+      "category": "ui",
+      "tags": [
+        "done",
+        "tick",
+        "ok",
+        "confirm"
+      ],
+      "motion": "draw"
+    },
+    {
+      "name": "filter",
+      "component": "Filter",
+      "category": "ui",
+      "tags": [
+        "funnel",
+        "refine"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "sort",
+      "component": "Sort",
+      "category": "ui",
+      "tags": [
+        "order",
+        "arrange"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "grid-view",
+      "component": "GridView",
+      "category": "ui",
+      "tags": [
+        "tiles",
+        "layout",
+        "gallery"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "list-view",
+      "component": "ListView",
+      "category": "ui",
+      "tags": [
+        "rows",
+        "lines"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "sidebar-toggle",
+      "component": "SidebarToggle",
+      "category": "ui",
+      "tags": [
+        "panel",
+        "drawer",
+        "collapse"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "fullscreen",
+      "component": "Fullscreen",
+      "category": "ui",
+      "tags": [
+        "maximize",
+        "enlarge"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "arrow-up-right",
+      "component": "ArrowUpRight",
+      "category": "ui",
+      "tags": [
+        "diagonal",
+        "trend"
+      ],
+      "motion": "nudge-ur"
+    },
+    {
+      "name": "arrow-down-left",
+      "component": "ArrowDownLeft",
+      "category": "ui",
+      "tags": [
+        "diagonal"
+      ],
+      "motion": "nudge-dl"
+    },
+    {
+      "name": "arrow-left-right",
+      "component": "ArrowLeftRight",
+      "category": "ui",
+      "tags": [
+        "swap",
+        "exchange",
+        "transfer"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "arrow-up-down",
+      "component": "ArrowUpDown",
+      "category": "ui",
+      "tags": [
+        "swap",
+        "sort",
+        "vertical"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "undo",
+      "component": "Undo",
+      "category": "ui",
+      "tags": [
+        "back",
+        "revert"
+      ],
+      "motion": "nudge-l"
+    },
+    {
+      "name": "redo",
+      "component": "Redo",
+      "category": "ui",
+      "tags": [
+        "forward",
+        "repeat"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "chevrons-left",
+      "component": "ChevronsLeft",
+      "category": "ui",
+      "tags": [
+        "first",
+        "rewind",
+        "double"
+      ],
+      "motion": "nudge-l"
+    },
+    {
+      "name": "chevrons-right",
+      "component": "ChevronsRight",
+      "category": "ui",
+      "tags": [
+        "last",
+        "forward",
+        "double"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "caret-down",
+      "component": "CaretDown",
+      "category": "ui",
+      "tags": [
+        "triangle",
+        "dropdown",
+        "select"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "drag-handle",
+      "component": "DragHandle",
+      "category": "ui",
+      "tags": [
+        "grip",
+        "reorder",
+        "dots"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "move",
+      "component": "Move",
+      "category": "ui",
+      "tags": [
+        "drag",
+        "pan",
+        "arrows"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "expand",
+      "component": "Expand",
+      "category": "ui",
+      "tags": [
+        "maximize",
+        "grow"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "collapse",
+      "component": "Collapse",
+      "category": "ui",
+      "tags": [
+        "minimize",
+        "shrink"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "zoom-in",
+      "component": "ZoomIn",
+      "category": "ui",
+      "tags": [
+        "magnify",
+        "enlarge",
+        "plus"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "zoom-out",
+      "component": "ZoomOut",
+      "category": "ui",
+      "tags": [
+        "reduce",
+        "minus"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "layout",
+      "component": "Layout",
+      "category": "ui",
+      "tags": [
+        "template",
+        "wireframe",
+        "page"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "layout-columns",
+      "component": "LayoutColumns",
+      "category": "ui",
+      "tags": [
+        "columns",
+        "grid"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "panel-left",
+      "component": "PanelLeft",
+      "category": "ui",
+      "tags": [
+        "sidebar",
+        "left"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "panel-right",
+      "component": "PanelRight",
+      "category": "ui",
+      "tags": [
+        "sidebar",
+        "right",
+        "inspector"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "modal",
+      "component": "Modal",
+      "category": "ui",
+      "tags": [
+        "dialog",
+        "popup",
+        "window"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "tabs",
+      "component": "Tabs",
+      "category": "ui",
+      "tags": [
+        "tab",
+        "bar",
+        "browser"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "accordion",
+      "component": "Accordion",
+      "category": "ui",
+      "tags": [
+        "collapse",
+        "expand",
+        "faq"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "toggle-on",
+      "component": "ToggleOn",
+      "category": "ui",
+      "tags": [
+        "switch",
+        "enable",
+        "active"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "toggle-off",
+      "component": "ToggleOff",
+      "category": "ui",
+      "tags": [
+        "switch",
+        "disable",
+        "inactive"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "checkbox",
+      "component": "Checkbox",
+      "category": "ui",
+      "tags": [
+        "tick",
+        "select",
+        "done"
+      ],
+      "motion": "draw"
+    },
+    {
+      "name": "radio",
+      "component": "Radio",
+      "category": "ui",
+      "tags": [
+        "option",
+        "select",
+        "choice"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "dropdown",
+      "component": "Dropdown",
+      "category": "ui",
+      "tags": [
+        "select",
+        "menu",
+        "combobox"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "date-picker",
+      "component": "DatePicker",
+      "category": "ui",
+      "tags": [
+        "calendar",
+        "date",
+        "day",
+        "select"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "pagination",
+      "component": "Pagination",
+      "category": "ui",
+      "tags": [
+        "pages",
+        "next",
+        "previous"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "breadcrumb",
+      "component": "Breadcrumb",
+      "category": "ui",
+      "tags": [
+        "path",
+        "trail",
+        "navigation"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "tooltip",
+      "component": "Tooltip",
+      "category": "ui",
+      "tags": [
+        "hint",
+        "popover",
+        "help"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "badge",
+      "component": "Badge",
+      "category": "ui",
+      "tags": [
+        "pill",
+        "tag",
+        "label",
+        "chip",
+        "status"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "progress-bar",
+      "component": "ProgressBar",
+      "category": "ui",
+      "tags": [
+        "loading",
+        "meter",
+        "percent"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "skeleton",
+      "component": "Skeleton",
+      "category": "ui",
+      "tags": [
+        "placeholder",
+        "loading",
+        "shimmer"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "pin",
+      "component": "Pin",
+      "category": "ui",
+      "tags": [
+        "pushpin",
+        "stick",
+        "favourite"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "light-mode",
+      "component": "LightMode",
+      "category": "ui",
+      "tags": [
+        "sun",
+        "theme",
+        "day",
+        "bright"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "dark-mode",
+      "component": "DarkMode",
+      "category": "ui",
+      "tags": [
+        "moon",
+        "theme",
+        "night"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "language",
+      "component": "Language",
+      "category": "ui",
+      "tags": [
+        "globe",
+        "translate",
+        "locale",
+        "international"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "keyboard-shortcut",
+      "component": "KeyboardShortcut",
+      "category": "ui",
+      "tags": [
+        "keyboard",
+        "keys",
+        "hotkey",
+        "typing"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "command-menu",
+      "component": "CommandMenu",
+      "category": "ui",
+      "tags": [
+        "cmd",
+        "palette",
+        "shortcut",
+        "search"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "dashboard",
+      "component": "Dashboard",
+      "category": "dashboard",
+      "tags": [
+        "overview",
+        "home",
+        "panel",
+        "admin"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "chart-bar",
+      "component": "ChartBar",
+      "category": "dashboard",
+      "tags": [
+        "graph",
+        "column",
+        "statistics"
+      ],
+      "motion": "grow"
+    },
+    {
+      "name": "chart-line",
+      "component": "ChartLine",
+      "category": "dashboard",
+      "tags": [
+        "graph",
+        "trend",
+        "statistics"
+      ],
+      "motion": "draw"
+    },
+    {
+      "name": "chart-pie",
+      "component": "ChartPie",
+      "category": "dashboard",
+      "tags": [
+        "graph",
+        "share",
+        "proportion"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "chart-area",
+      "component": "ChartArea",
+      "category": "dashboard",
+      "tags": [
+        "graph",
+        "trend",
+        "volume"
+      ],
+      "motion": "grow"
+    },
+    {
+      "name": "kpi-up",
+      "component": "KpiUp",
+      "category": "dashboard",
+      "tags": [
+        "trend",
+        "growth",
+        "increase",
+        "up"
+      ],
+      "motion": "nudge-ur"
+    },
+    {
+      "name": "kpi-down",
+      "component": "KpiDown",
+      "category": "dashboard",
+      "tags": [
+        "trend",
+        "decline",
+        "decrease",
+        "down"
+      ],
+      "motion": "nudge-dr"
+    },
+    {
+      "name": "funnel",
+      "component": "Funnel",
+      "category": "dashboard",
+      "tags": [
+        "conversion",
+        "pipeline",
+        "sales",
+        "stages"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "report",
+      "component": "Report",
+      "category": "dashboard",
+      "tags": [
+        "document",
+        "analytics",
+        "summary"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "calendar",
+      "component": "Calendar",
+      "category": "dashboard",
+      "tags": [
+        "date",
+        "schedule",
+        "month",
+        "event"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "clock",
+      "component": "Clock",
+      "category": "dashboard",
+      "tags": [
+        "time",
+        "hour",
+        "watch"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "target",
+      "component": "Target",
+      "category": "dashboard",
+      "tags": [
+        "goal",
+        "aim",
+        "focus",
+        "bullseye"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "workspace",
+      "component": "Workspace",
+      "category": "dashboard",
+      "tags": [
+        "briefcase",
+        "work",
+        "office",
+        "business"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "kanban",
+      "component": "Kanban",
+      "category": "dashboard",
+      "tags": [
+        "board",
+        "columns",
+        "tasks",
+        "agile"
+      ],
+      "motion": "grow"
+    },
+    {
+      "name": "table",
+      "component": "Table",
+      "category": "dashboard",
+      "tags": [
+        "grid",
+        "spreadsheet",
+        "rows",
+        "data"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "widget",
+      "component": "Widget",
+      "category": "dashboard",
+      "tags": [
+        "blocks",
+        "components",
+        "apps",
+        "add-ons"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "activity",
+      "component": "Activity",
+      "category": "dashboard",
+      "tags": [
+        "pulse",
+        "heartbeat",
+        "monitor",
+        "live"
+      ],
+      "motion": "draw"
+    },
+    {
+      "name": "goal-flag",
+      "component": "GoalFlag",
+      "category": "dashboard",
+      "tags": [
+        "milestone",
+        "finish",
+        "objective"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "invoice",
+      "component": "Invoice",
+      "category": "dashboard",
+      "tags": [
+        "bill",
+        "document",
+        "payment",
+        "request"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "subscription",
+      "component": "Subscription",
+      "category": "dashboard",
+      "tags": [
+        "recurring",
+        "renew",
+        "plan",
+        "billing"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "usage-meter",
+      "component": "UsageMeter",
+      "category": "dashboard",
+      "tags": [
+        "gauge",
+        "speed",
+        "limit",
+        "quota"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "plan-upgrade",
+      "component": "PlanUpgrade",
+      "category": "dashboard",
+      "tags": [
+        "crown",
+        "premium",
+        "pro",
+        "upgrade"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "team-seats",
+      "component": "TeamSeats",
+      "category": "dashboard",
+      "tags": [
+        "seat",
+        "chair",
+        "licence",
+        "members"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "data-export",
+      "component": "DataExport",
+      "category": "dashboard",
+      "tags": [
+        "database",
+        "download",
+        "csv",
+        "out"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "chart-donut",
+      "component": "ChartDonut",
+      "category": "dashboard",
+      "tags": [
+        "ring",
+        "graph",
+        "share"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "chart-scatter",
+      "component": "ChartScatter",
+      "category": "dashboard",
+      "tags": [
+        "plot",
+        "dots",
+        "correlation"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "chart-candlestick",
+      "component": "ChartCandlestick",
+      "category": "dashboard",
+      "tags": [
+        "stock",
+        "trading",
+        "finance",
+        "market"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "chart-gauge",
+      "component": "ChartGauge",
+      "category": "dashboard",
+      "tags": [
+        "meter",
+        "half",
+        "donut",
+        "score"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "heatmap",
+      "component": "Heatmap",
+      "category": "dashboard",
+      "tags": [
+        "grid",
+        "matrix",
+        "density"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cohort",
+      "component": "Cohort",
+      "category": "dashboard",
+      "tags": [
+        "retention",
+        "table",
+        "matrix",
+        "analysis"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "retention",
+      "component": "Retention",
+      "category": "dashboard",
+      "tags": [
+        "magnet",
+        "keep",
+        "loyalty",
+        "sticky"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "churn",
+      "component": "Churn",
+      "category": "dashboard",
+      "tags": [
+        "user",
+        "leave",
+        "lost",
+        "cancel"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "revenue",
+      "component": "Revenue",
+      "category": "dashboard",
+      "tags": [
+        "money",
+        "bag",
+        "income",
+        "sales"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "mrr",
+      "component": "Mrr",
+      "category": "dashboard",
+      "tags": [
+        "monthly",
+        "recurring",
+        "revenue",
+        "arr"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "profit",
+      "component": "Profit",
+      "category": "dashboard",
+      "tags": [
+        "gain",
+        "earnings",
+        "up",
+        "money"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "expense",
+      "component": "Expense",
+      "category": "dashboard",
+      "tags": [
+        "cost",
+        "spend",
+        "loss",
+        "down",
+        "money"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "budget",
+      "component": "Budget",
+      "category": "dashboard",
+      "tags": [
+        "piggy",
+        "bank",
+        "savings",
+        "plan",
+        "money"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "forecast",
+      "component": "Forecast",
+      "category": "dashboard",
+      "tags": [
+        "prediction",
+        "projection",
+        "future",
+        "trend"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "segment",
+      "component": "Segment",
+      "category": "dashboard",
+      "tags": [
+        "audience",
+        "split",
+        "groups",
+        "pie"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "kpi-card",
+      "component": "KpiCard",
+      "category": "dashboard",
+      "tags": [
+        "metric",
+        "stat",
+        "widget",
+        "card"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "leaderboard",
+      "component": "Leaderboard",
+      "category": "dashboard",
+      "tags": [
+        "podium",
+        "ranking",
+        "winners",
+        "top"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "timeline",
+      "component": "Timeline",
+      "category": "dashboard",
+      "tags": [
+        "history",
+        "events",
+        "steps"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "roadmap",
+      "component": "Roadmap",
+      "category": "dashboard",
+      "tags": [
+        "plan",
+        "route",
+        "path",
+        "future"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "milestone",
+      "component": "Milestone",
+      "category": "dashboard",
+      "tags": [
+        "diamond",
+        "checkpoint",
+        "phase"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "sprint",
+      "component": "Sprint",
+      "category": "dashboard",
+      "tags": [
+        "stopwatch",
+        "timer",
+        "agile",
+        "iteration"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "task-check",
+      "component": "TaskCheck",
+      "category": "dashboard",
+      "tags": [
+        "clipboard",
+        "done",
+        "complete"
+      ],
+      "motion": "draw"
+    },
+    {
+      "name": "task-list",
+      "component": "TaskList",
+      "category": "dashboard",
+      "tags": [
+        "checklist",
+        "todo",
+        "items"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "project",
+      "component": "Project",
+      "category": "dashboard",
+      "tags": [
+        "folder",
+        "work",
+        "kanban"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "okr",
+      "component": "Okr",
+      "category": "dashboard",
+      "tags": [
+        "objectives",
+        "key",
+        "results",
+        "goals",
+        "target"
+      ],
+      "motion": "nudge-ur"
+    },
+    {
+      "name": "onboarding",
+      "component": "Onboarding",
+      "category": "dashboard",
+      "tags": [
+        "steps",
+        "stepper",
+        "welcome",
+        "progress"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "free-trial",
+      "component": "FreeTrial",
+      "category": "dashboard",
+      "tags": [
+        "hourglass",
+        "time",
+        "limited",
+        "trial"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "pricing-table",
+      "component": "PricingTable",
+      "category": "dashboard",
+      "tags": [
+        "plans",
+        "tiers",
+        "compare"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "billing",
+      "component": "Billing",
+      "category": "dashboard",
+      "tags": [
+        "invoice",
+        "cycle",
+        "payment",
+        "monthly"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "audit-log",
+      "component": "AuditLog",
+      "category": "dashboard",
+      "tags": [
+        "history",
+        "log",
+        "records",
+        "time"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-sparkle",
+      "component": "AiSparkle",
+      "category": "ai",
+      "tags": [
+        "magic",
+        "generate",
+        "ai",
+        "stars"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-chat",
+      "component": "AiChat",
+      "category": "ai",
+      "tags": [
+        "assistant",
+        "conversation",
+        "chatbot",
+        "message"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-agent",
+      "component": "AiAgent",
+      "category": "ai",
+      "tags": [
+        "robot",
+        "bot",
+        "assistant",
+        "autonomous"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "ai-prompt",
+      "component": "AiPrompt",
+      "category": "ai",
+      "tags": [
+        "input",
+        "command",
+        "instruction"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-generate-image",
+      "component": "AiGenerateImage",
+      "category": "ai",
+      "tags": [
+        "picture",
+        "create",
+        "art",
+        "image",
+        "generation"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-generate-text",
+      "component": "AiGenerateText",
+      "category": "ai",
+      "tags": [
+        "write",
+        "content",
+        "copy",
+        "generation"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-voice",
+      "component": "AiVoice",
+      "category": "ai",
+      "tags": [
+        "speech",
+        "audio",
+        "wave",
+        "voice",
+        "assistant"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "ai-model",
+      "component": "AiModel",
+      "category": "ai",
+      "tags": [
+        "neural",
+        "network",
+        "llm",
+        "model"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-brain",
+      "component": "AiBrain",
+      "category": "ai",
+      "tags": [
+        "intelligence",
+        "mind",
+        "think"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "ai-token",
+      "component": "AiToken",
+      "category": "ai",
+      "tags": [
+        "tokens",
+        "usage",
+        "unit",
+        "llm"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "ai-context-window",
+      "component": "AiContextWindow",
+      "category": "ai",
+      "tags": [
+        "context",
+        "length",
+        "memory",
+        "window",
+        "llm"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-rag-search",
+      "component": "AiRagSearch",
+      "category": "ai",
+      "tags": [
+        "retrieval",
+        "documents",
+        "search",
+        "rag"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "ai-embedding",
+      "component": "AiEmbedding",
+      "category": "ai",
+      "tags": [
+        "vector",
+        "space",
+        "dimensions"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-fine-tune",
+      "component": "AiFineTune",
+      "category": "ai",
+      "tags": [
+        "tuning",
+        "adjust",
+        "training",
+        "sliders"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-workflow",
+      "component": "AiWorkflow",
+      "category": "ai",
+      "tags": [
+        "flow",
+        "pipeline",
+        "nodes",
+        "automation"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-automation",
+      "component": "AiAutomation",
+      "category": "ai",
+      "tags": [
+        "bolt",
+        "lightning",
+        "auto",
+        "fast",
+        "zap"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-copilot",
+      "component": "AiCopilot",
+      "category": "ai",
+      "tags": [
+        "pilot",
+        "assistant",
+        "helper",
+        "goggles"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-summarize",
+      "component": "AiSummarize",
+      "category": "ai",
+      "tags": [
+        "summary",
+        "tldr",
+        "shorten",
+        "digest"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-translate",
+      "component": "AiTranslate",
+      "category": "ai",
+      "tags": [
+        "language",
+        "translation",
+        "localise"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-code",
+      "component": "AiCode",
+      "category": "ai",
+      "tags": [
+        "programming",
+        "developer",
+        "copilot",
+        "code"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-guardrail",
+      "component": "AiGuardrail",
+      "category": "ai",
+      "tags": [
+        "safety",
+        "guard",
+        "protect",
+        "policy"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-human-in-loop",
+      "component": "AiHumanInLoop",
+      "category": "ai",
+      "tags": [
+        "review",
+        "approval",
+        "person",
+        "loop"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "ai-memory",
+      "component": "AiMemory",
+      "category": "ai",
+      "tags": [
+        "ram",
+        "remember",
+        "storage",
+        "recall"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-tool-call",
+      "component": "AiToolCall",
+      "category": "ai",
+      "tags": [
+        "wrench",
+        "function",
+        "tools",
+        "plugin"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "ai-image-edit",
+      "component": "AiImageEdit",
+      "category": "ai",
+      "tags": [
+        "photo",
+        "retouch",
+        "edit",
+        "image"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-image-upscale",
+      "component": "AiImageUpscale",
+      "category": "ai",
+      "tags": [
+        "enhance",
+        "resolution",
+        "enlarge",
+        "hd"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-remove-background",
+      "component": "AiRemoveBackground",
+      "category": "ai",
+      "tags": [
+        "cutout",
+        "bg",
+        "removal",
+        "subject"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-video",
+      "component": "AiVideo",
+      "category": "ai",
+      "tags": [
+        "movie",
+        "film",
+        "generation",
+        "clip"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-music",
+      "component": "AiMusic",
+      "category": "ai",
+      "tags": [
+        "song",
+        "audio",
+        "sound",
+        "generation"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "ai-speech-to-text",
+      "component": "AiSpeechToText",
+      "category": "ai",
+      "tags": [
+        "transcribe",
+        "dictation",
+        "voice",
+        "typing"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-text-to-speech",
+      "component": "AiTextToSpeech",
+      "category": "ai",
+      "tags": [
+        "read",
+        "aloud",
+        "voice",
+        "narration",
+        "audio"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-ocr",
+      "component": "AiOcr",
+      "category": "ai",
+      "tags": [
+        "scan",
+        "text",
+        "recognition",
+        "extract"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-vision",
+      "component": "AiVision",
+      "category": "ai",
+      "tags": [
+        "eye",
+        "see",
+        "image",
+        "recognition"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-search",
+      "component": "AiSearch",
+      "category": "ai",
+      "tags": [
+        "find",
+        "smart",
+        "search",
+        "answer"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "ai-answer",
+      "component": "AiAnswer",
+      "category": "ai",
+      "tags": [
+        "reply",
+        "response",
+        "result"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-citation",
+      "component": "AiCitation",
+      "category": "ai",
+      "tags": [
+        "quote",
+        "source",
+        "reference"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-rewrite",
+      "component": "AiRewrite",
+      "category": "ai",
+      "tags": [
+        "edit",
+        "paraphrase",
+        "improve",
+        "pen"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-autocomplete",
+      "component": "AiAutocomplete",
+      "category": "ai",
+      "tags": [
+        "suggest",
+        "complete",
+        "typing",
+        "ghost",
+        "text"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-chatbot-widget",
+      "component": "AiChatbotWidget",
+      "category": "ai",
+      "tags": [
+        "support",
+        "launcher",
+        "website",
+        "bot"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-avatar",
+      "component": "AiAvatar",
+      "category": "ai",
+      "tags": [
+        "persona",
+        "profile",
+        "user",
+        "generated"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-multi-agent",
+      "component": "AiMultiAgent",
+      "category": "ai",
+      "tags": [
+        "bots",
+        "team",
+        "swarm",
+        "agents"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-orchestrator",
+      "component": "AiOrchestrator",
+      "category": "ai",
+      "tags": [
+        "coordinate",
+        "hub",
+        "agents",
+        "manage"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "ai-reasoning",
+      "component": "AiReasoning",
+      "category": "ai",
+      "tags": [
+        "thinking",
+        "idea",
+        "bulb",
+        "logic"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "ai-evaluate",
+      "component": "AiEvaluate",
+      "category": "ai",
+      "tags": [
+        "scale",
+        "judge",
+        "compare",
+        "evals"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "ai-benchmark",
+      "component": "AiBenchmark",
+      "category": "ai",
+      "tags": [
+        "score",
+        "compare",
+        "performance",
+        "leaderboard"
+      ],
+      "motion": "grow"
+    },
+    {
+      "name": "ai-dataset",
+      "component": "AiDataset",
+      "category": "ai",
+      "tags": [
+        "data",
+        "training",
+        "corpus",
+        "database"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-training",
+      "component": "AiTraining",
+      "category": "ai",
+      "tags": [
+        "learn",
+        "education",
+        "graduation",
+        "course"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-gpu",
+      "component": "AiGpu",
+      "category": "ai",
+      "tags": [
+        "graphics",
+        "card",
+        "compute",
+        "hardware",
+        "nvidia"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "ai-api",
+      "component": "AiApi",
+      "category": "ai",
+      "tags": [
+        "endpoint",
+        "integration",
+        "json",
+        "developer"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-prompt-library",
+      "component": "AiPromptLibrary",
+      "category": "ai",
+      "tags": [
+        "templates",
+        "saved",
+        "prompts",
+        "collection"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-temperature",
+      "component": "AiTemperature",
+      "category": "ai",
+      "tags": [
+        "creativity",
+        "randomness",
+        "thermometer",
+        "setting"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-hallucination",
+      "component": "AiHallucination",
+      "category": "ai",
+      "tags": [
+        "wrong",
+        "confused",
+        "error",
+        "dream"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-feedback",
+      "component": "AiFeedback",
+      "category": "ai",
+      "tags": [
+        "thumbs",
+        "up",
+        "rating",
+        "like",
+        "rlhf"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "ai-moderation",
+      "component": "AiModeration",
+      "category": "ai",
+      "tags": [
+        "gavel",
+        "review",
+        "policy",
+        "judge"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "ai-knowledge-base",
+      "component": "AiKnowledgeBase",
+      "category": "ai",
+      "tags": [
+        "book",
+        "docs",
+        "knowledge",
+        "wiki"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ai-mcp-server",
+      "component": "AiMcpServer",
+      "category": "ai",
+      "tags": [
+        "model",
+        "context",
+        "protocol",
+        "plug",
+        "connector"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "ai-browser-agent",
+      "component": "AiBrowserAgent",
+      "category": "ai",
+      "tags": [
+        "web",
+        "automation",
+        "computer",
+        "use"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-scheduler",
+      "component": "AiScheduler",
+      "category": "ai",
+      "tags": [
+        "calendar",
+        "automate",
+        "schedule",
+        "plan"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-trigger",
+      "component": "AiTrigger",
+      "category": "ai",
+      "tags": [
+        "event",
+        "start",
+        "click",
+        "run"
+      ],
+      "motion": "twinkle"
+    },
+    {
+      "name": "ai-credits",
+      "component": "AiCredits",
+      "category": "ai",
+      "tags": [
+        "coins",
+        "usage",
+        "balance",
+        "billing"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "cart",
+      "component": "Cart",
+      "category": "ecommerce",
+      "tags": [
+        "shopping",
+        "basket",
+        "buy",
+        "trolley"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "cart-add",
+      "component": "CartAdd",
+      "category": "ecommerce",
+      "tags": [
+        "add",
+        "to",
+        "cart",
+        "plus",
+        "shopping"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "bag",
+      "component": "Bag",
+      "category": "ecommerce",
+      "tags": [
+        "shopping",
+        "bag",
+        "purchase",
+        "tote"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "store",
+      "component": "Store",
+      "category": "ecommerce",
+      "tags": [
+        "shop",
+        "storefront",
+        "retail"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "product",
+      "component": "Product",
+      "category": "ecommerce",
+      "tags": [
+        "box",
+        "item",
+        "cube",
+        "goods"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "price-tag",
+      "component": "PriceTag",
+      "category": "ecommerce",
+      "tags": [
+        "label",
+        "price",
+        "cost"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "discount",
+      "component": "Discount",
+      "category": "ecommerce",
+      "tags": [
+        "percent",
+        "sale",
+        "offer",
+        "badge"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "coupon",
+      "component": "Coupon",
+      "category": "ecommerce",
+      "tags": [
+        "voucher",
+        "ticket",
+        "promo",
+        "code"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "wishlist",
+      "component": "Wishlist",
+      "category": "ecommerce",
+      "tags": [
+        "favourite",
+        "saved",
+        "heart",
+        "list"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "compare",
+      "component": "Compare",
+      "category": "ecommerce",
+      "tags": [
+        "versus",
+        "side",
+        "by",
+        "side",
+        "swap"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "credit-card",
+      "component": "CreditCard",
+      "category": "ecommerce",
+      "tags": [
+        "card",
+        "payment",
+        "debit",
+        "visa"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "wallet",
+      "component": "Wallet",
+      "category": "ecommerce",
+      "tags": [
+        "purse",
+        "money",
+        "balance"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cash-on-delivery",
+      "component": "CashOnDelivery",
+      "category": "ecommerce",
+      "tags": [
+        "cod",
+        "cash",
+        "pay",
+        "on",
+        "arrival",
+        "parcel"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "mobile-payment",
+      "component": "MobilePayment",
+      "category": "ecommerce",
+      "tags": [
+        "phone",
+        "pay",
+        "wallet",
+        "app"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "receipt",
+      "component": "Receipt",
+      "category": "ecommerce",
+      "tags": [
+        "bill",
+        "invoice",
+        "slip",
+        "proof"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "delivery-truck",
+      "component": "DeliveryTruck",
+      "category": "ecommerce",
+      "tags": [
+        "shipping",
+        "delivery",
+        "lorry",
+        "van"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "package",
+      "component": "Package",
+      "category": "ecommerce",
+      "tags": [
+        "parcel",
+        "box",
+        "shipment"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "return-box",
+      "component": "ReturnBox",
+      "category": "ecommerce",
+      "tags": [
+        "return",
+        "refund",
+        "parcel",
+        "send",
+        "back"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "order-tracking",
+      "component": "OrderTracking",
+      "category": "ecommerce",
+      "tags": [
+        "track",
+        "shipment",
+        "route",
+        "location"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "review-star",
+      "component": "ReviewStar",
+      "category": "ecommerce",
+      "tags": [
+        "rating",
+        "feedback",
+        "testimonial"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "gift",
+      "component": "Gift",
+      "category": "ecommerce",
+      "tags": [
+        "present",
+        "box",
+        "surprise"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "barcode",
+      "component": "Barcode",
+      "category": "ecommerce",
+      "tags": [
+        "scan",
+        "sku",
+        "code",
+        "product"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "qr-code",
+      "component": "QrCode",
+      "category": "ecommerce",
+      "tags": [
+        "scan",
+        "code",
+        "link",
+        "pay"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "refund",
+      "component": "Refund",
+      "category": "ecommerce",
+      "tags": [
+        "money",
+        "back",
+        "return",
+        "payment"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "cart-remove",
+      "component": "CartRemove",
+      "category": "ecommerce",
+      "tags": [
+        "remove",
+        "from",
+        "cart",
+        "minus"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "cart-check",
+      "component": "CartCheck",
+      "category": "ecommerce",
+      "tags": [
+        "added",
+        "cart",
+        "done",
+        "checkout"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "cart-empty",
+      "component": "CartEmpty",
+      "category": "ecommerce",
+      "tags": [
+        "empty",
+        "cart",
+        "nothing"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "bag-add",
+      "component": "BagAdd",
+      "category": "ecommerce",
+      "tags": [
+        "add",
+        "to",
+        "bag",
+        "plus",
+        "shopping"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "product-variant",
+      "component": "ProductVariant",
+      "category": "ecommerce",
+      "tags": [
+        "options",
+        "size",
+        "colour",
+        "sku",
+        "versions"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "size-guide",
+      "component": "SizeGuide",
+      "category": "ecommerce",
+      "tags": [
+        "ruler",
+        "measure",
+        "fit",
+        "chart"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "color-swatch",
+      "component": "ColorSwatch",
+      "category": "ecommerce",
+      "tags": [
+        "colour",
+        "palette",
+        "shades",
+        "variants"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "stock-in",
+      "component": "StockIn",
+      "category": "ecommerce",
+      "tags": [
+        "inventory",
+        "restock",
+        "add",
+        "incoming"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "stock-out",
+      "component": "StockOut",
+      "category": "ecommerce",
+      "tags": [
+        "inventory",
+        "sold",
+        "out",
+        "outgoing"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "back-in-stock",
+      "component": "BackInStock",
+      "category": "ecommerce",
+      "tags": [
+        "restocked",
+        "available",
+        "again"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "inventory",
+      "component": "Inventory",
+      "category": "ecommerce",
+      "tags": [
+        "stock",
+        "shelves",
+        "storage",
+        "goods"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "warehouse",
+      "component": "Warehouse",
+      "category": "ecommerce",
+      "tags": [
+        "storage",
+        "depot",
+        "fulfilment"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "price-drop",
+      "component": "PriceDrop",
+      "category": "ecommerce",
+      "tags": [
+        "lower",
+        "price",
+        "sale",
+        "reduced"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "flash-sale",
+      "component": "FlashSale",
+      "category": "ecommerce",
+      "tags": [
+        "lightning",
+        "deal",
+        "limited",
+        "time",
+        "offer"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "bundle-offer",
+      "component": "BundleOffer",
+      "category": "ecommerce",
+      "tags": [
+        "combo",
+        "pack",
+        "multiple",
+        "products",
+        "deal"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cashback",
+      "component": "Cashback",
+      "category": "ecommerce",
+      "tags": [
+        "money",
+        "back",
+        "reward",
+        "card"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "loyalty-points",
+      "component": "LoyaltyPoints",
+      "category": "ecommerce",
+      "tags": [
+        "rewards",
+        "medal",
+        "points",
+        "member"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "gift-card",
+      "component": "GiftCard",
+      "category": "ecommerce",
+      "tags": [
+        "voucher",
+        "present",
+        "card",
+        "credit"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "checkout",
+      "component": "Checkout",
+      "category": "ecommerce",
+      "tags": [
+        "pay",
+        "proceed",
+        "order",
+        "cart"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "payment-success",
+      "component": "PaymentSuccess",
+      "category": "ecommerce",
+      "tags": [
+        "paid",
+        "approved",
+        "card",
+        "done"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "payment-failed",
+      "component": "PaymentFailed",
+      "category": "ecommerce",
+      "tags": [
+        "declined",
+        "error",
+        "card"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "order-list",
+      "component": "OrderList",
+      "category": "ecommerce",
+      "tags": [
+        "orders",
+        "history",
+        "list",
+        "purchases"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "order-cancel",
+      "component": "OrderCancel",
+      "category": "ecommerce",
+      "tags": [
+        "cancel",
+        "order",
+        "parcel",
+        "void"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "pre-order",
+      "component": "PreOrder",
+      "category": "ecommerce",
+      "tags": [
+        "reserve",
+        "upcoming",
+        "book",
+        "ahead"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "pickup-point",
+      "component": "PickupPoint",
+      "category": "ecommerce",
+      "tags": [
+        "collect",
+        "location",
+        "parcel",
+        "point"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "store-locator",
+      "component": "StoreLocator",
+      "category": "ecommerce",
+      "tags": [
+        "find",
+        "shop",
+        "location",
+        "map"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "customer-support",
+      "component": "CustomerSupport",
+      "category": "ecommerce",
+      "tags": [
+        "help",
+        "headset",
+        "service",
+        "agent"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "live-shopping",
+      "component": "LiveShopping",
+      "category": "ecommerce",
+      "tags": [
+        "stream",
+        "live",
+        "sale",
+        "video"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "recently-viewed",
+      "component": "RecentlyViewed",
+      "category": "ecommerce",
+      "tags": [
+        "history",
+        "seen",
+        "eye",
+        "clock"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "weight-scale",
+      "component": "WeightScale",
+      "category": "ecommerce",
+      "tags": [
+        "weigh",
+        "kg",
+        "grocery",
+        "kitchen"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "grocery-basket",
+      "component": "GroceryBasket",
+      "category": "ecommerce",
+      "tags": [
+        "basket",
+        "food",
+        "supermarket"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "fresh-produce",
+      "component": "FreshProduce",
+      "category": "ecommerce",
+      "tags": [
+        "apple",
+        "fruit",
+        "organic",
+        "food",
+        "vegetables"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "category-fashion",
+      "component": "CategoryFashion",
+      "category": "ecommerce",
+      "tags": [
+        "clothes",
+        "tshirt",
+        "apparel"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "category-electronics",
+      "component": "CategoryElectronics",
+      "category": "ecommerce",
+      "tags": [
+        "laptop",
+        "devices",
+        "gadgets",
+        "tech"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "category-beauty",
+      "component": "CategoryBeauty",
+      "category": "ecommerce",
+      "tags": [
+        "lipstick",
+        "cosmetics",
+        "makeup"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "category-home",
+      "component": "CategoryHome",
+      "category": "ecommerce",
+      "tags": [
+        "sofa",
+        "furniture",
+        "living",
+        "decor"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "seller-badge",
+      "component": "SellerBadge",
+      "category": "ecommerce",
+      "tags": [
+        "top",
+        "seller",
+        "verified",
+        "star",
+        "badge"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "marketplace",
+      "component": "Marketplace",
+      "category": "ecommerce",
+      "tags": [
+        "stall",
+        "vendors",
+        "multi",
+        "seller",
+        "bazaar"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "auction",
+      "component": "Auction",
+      "category": "ecommerce",
+      "tags": [
+        "gavel",
+        "bid",
+        "hammer"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "subscription-box",
+      "component": "SubscriptionBox",
+      "category": "ecommerce",
+      "tags": [
+        "recurring",
+        "box",
+        "monthly",
+        "delivery"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "mobile-wallet-balance",
+      "component": "MobileWalletBalance",
+      "category": "payment-delivery",
+      "tags": [
+        "bkash",
+        "nagad",
+        "rocket",
+        "balance",
+        "phone",
+        "money"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "mobile-wallet-send",
+      "component": "MobileWalletSend",
+      "category": "payment-delivery",
+      "tags": [
+        "send",
+        "money",
+        "transfer",
+        "mobile",
+        "banking"
+      ],
+      "motion": "nudge-ur"
+    },
+    {
+      "name": "mobile-wallet-receive",
+      "component": "MobileWalletReceive",
+      "category": "payment-delivery",
+      "tags": [
+        "receive",
+        "money",
+        "incoming",
+        "mobile",
+        "banking"
+      ],
+      "motion": "nudge-dl"
+    },
+    {
+      "name": "cash-in",
+      "component": "CashIn",
+      "category": "payment-delivery",
+      "tags": [
+        "deposit",
+        "add",
+        "money",
+        "agent"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "cash-out",
+      "component": "CashOut",
+      "category": "payment-delivery",
+      "tags": [
+        "withdraw",
+        "money",
+        "agent"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "mobile-recharge",
+      "component": "MobileRecharge",
+      "category": "payment-delivery",
+      "tags": [
+        "top",
+        "up",
+        "airtime",
+        "flexiload",
+        "phone"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "bill-pay",
+      "component": "BillPay",
+      "category": "payment-delivery",
+      "tags": [
+        "utility",
+        "bill",
+        "electricity",
+        "gas",
+        "payment"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "payment-pin",
+      "component": "PaymentPin",
+      "category": "payment-delivery",
+      "tags": [
+        "pin",
+        "password",
+        "code",
+        "secure"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "otp-code",
+      "component": "OtpCode",
+      "category": "payment-delivery",
+      "tags": [
+        "one",
+        "time",
+        "password",
+        "sms",
+        "verification"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "bank",
+      "component": "Bank",
+      "category": "payment-delivery",
+      "tags": [
+        "banking",
+        "institution",
+        "finance"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "bank-transfer",
+      "component": "BankTransfer",
+      "category": "payment-delivery",
+      "tags": [
+        "wire",
+        "transfer",
+        "send",
+        "bank",
+        "money"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "emi-plan",
+      "component": "EmiPlan",
+      "category": "payment-delivery",
+      "tags": [
+        "instalment",
+        "monthly",
+        "payment",
+        "plan",
+        "credit"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "payment-link",
+      "component": "PaymentLink",
+      "category": "payment-delivery",
+      "tags": [
+        "pay",
+        "link",
+        "url",
+        "checkout",
+        "share"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "merchant-qr",
+      "component": "MerchantQr",
+      "category": "payment-delivery",
+      "tags": [
+        "scan",
+        "to",
+        "pay",
+        "qr",
+        "merchant",
+        "shop"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "split-payment",
+      "component": "SplitPayment",
+      "category": "payment-delivery",
+      "tags": [
+        "split",
+        "bill",
+        "share",
+        "divide",
+        "pay"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cod-collected",
+      "component": "CodCollected",
+      "category": "payment-delivery",
+      "tags": [
+        "cash",
+        "on",
+        "delivery",
+        "received",
+        "paid"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cod-pending",
+      "component": "CodPending",
+      "category": "payment-delivery",
+      "tags": [
+        "cash",
+        "on",
+        "delivery",
+        "waiting",
+        "due"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "taka-sign",
+      "component": "TakaSign",
+      "category": "payment-delivery",
+      "tags": [
+        "bdt",
+        "currency",
+        "bangladesh",
+        "money"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "currency-exchange",
+      "component": "CurrencyExchange",
+      "category": "payment-delivery",
+      "tags": [
+        "convert",
+        "forex",
+        "dollar",
+        "taka",
+        "rate"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "point-of-sale",
+      "component": "PointOfSale",
+      "category": "payment-delivery",
+      "tags": [
+        "pos",
+        "terminal",
+        "card",
+        "machine"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "delivery-bike",
+      "component": "DeliveryBike",
+      "category": "payment-delivery",
+      "tags": [
+        "bicycle",
+        "cycle",
+        "courier",
+        "eco"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "delivery-rider",
+      "component": "DeliveryRider",
+      "category": "payment-delivery",
+      "tags": [
+        "scooter",
+        "motorbike",
+        "courier",
+        "food"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "delivery-van",
+      "component": "DeliveryVan",
+      "category": "payment-delivery",
+      "tags": [
+        "van",
+        "vehicle",
+        "shipping"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "same-day-delivery",
+      "component": "SameDayDelivery",
+      "category": "payment-delivery",
+      "tags": [
+        "today",
+        "fast",
+        "quick",
+        "delivery",
+        "time"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "express-delivery",
+      "component": "ExpressDelivery",
+      "category": "payment-delivery",
+      "tags": [
+        "fast",
+        "shipping",
+        "priority",
+        "truck"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "delivery-zone",
+      "component": "DeliveryZone",
+      "category": "payment-delivery",
+      "tags": [
+        "area",
+        "coverage",
+        "radius",
+        "map"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "delivery-address",
+      "component": "DeliveryAddress",
+      "category": "payment-delivery",
+      "tags": [
+        "home",
+        "address",
+        "location",
+        "map",
+        "pin"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "parcel-handover",
+      "component": "ParcelHandover",
+      "category": "payment-delivery",
+      "tags": [
+        "hand",
+        "over",
+        "parcel",
+        "delivered",
+        "receive"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "courier-hub",
+      "component": "CourierHub",
+      "category": "payment-delivery",
+      "tags": [
+        "hub",
+        "sorting",
+        "centre",
+        "network"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "return-pickup",
+      "component": "ReturnPickup",
+      "category": "payment-delivery",
+      "tags": [
+        "return",
+        "collect",
+        "reverse",
+        "pickup"
+      ],
+      "motion": "nudge-l"
+    },
+    {
+      "name": "user",
+      "component": "User",
+      "category": "users",
+      "tags": [
+        "person",
+        "profile",
+        "account",
+        "member"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "user-add",
+      "component": "UserAdd",
+      "category": "users",
+      "tags": [
+        "add",
+        "person",
+        "invite",
+        "new",
+        "member"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "user-remove",
+      "component": "UserRemove",
+      "category": "users",
+      "tags": [
+        "remove",
+        "person",
+        "delete",
+        "member"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "users-group",
+      "component": "UsersGroup",
+      "category": "users",
+      "tags": [
+        "people",
+        "members",
+        "team",
+        "users"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "user-circle",
+      "component": "UserCircle",
+      "category": "users",
+      "tags": [
+        "avatar",
+        "profile",
+        "account"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "team",
+      "component": "Team",
+      "category": "users",
+      "tags": [
+        "group",
+        "people",
+        "department",
+        "crew"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "role-badge",
+      "component": "RoleBadge",
+      "category": "users",
+      "tags": [
+        "role",
+        "badge",
+        "staff",
+        "pass",
+        "lanyard"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "login",
+      "component": "Login",
+      "category": "users",
+      "tags": [
+        "sign",
+        "in",
+        "enter"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "logout",
+      "component": "Logout",
+      "category": "users",
+      "tags": [
+        "sign",
+        "out",
+        "exit",
+        "leave"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "lock",
+      "component": "Lock",
+      "category": "users",
+      "tags": [
+        "secure",
+        "private",
+        "closed",
+        "padlock"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "unlock",
+      "component": "Unlock",
+      "category": "users",
+      "tags": [
+        "open",
+        "unsecure",
+        "padlock"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "key",
+      "component": "Key",
+      "category": "users",
+      "tags": [
+        "password",
+        "access",
+        "credential"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "two-factor",
+      "component": "TwoFactor",
+      "category": "users",
+      "tags": [
+        "2fa",
+        "mfa",
+        "authenticator",
+        "verification"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "passkey",
+      "component": "Passkey",
+      "category": "users",
+      "tags": [
+        "passwordless",
+        "login",
+        "key",
+        "biometric"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "shield-check",
+      "component": "ShieldCheck",
+      "category": "users",
+      "tags": [
+        "secure",
+        "protected",
+        "safe",
+        "verified"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "fingerprint",
+      "component": "Fingerprint",
+      "category": "users",
+      "tags": [
+        "biometric",
+        "touch",
+        "id",
+        "identity"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "user-check",
+      "component": "UserCheck",
+      "category": "users",
+      "tags": [
+        "approved",
+        "verified",
+        "member"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "user-block",
+      "component": "UserBlock",
+      "category": "users",
+      "tags": [
+        "ban",
+        "block",
+        "banned",
+        "suspend"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "user-edit",
+      "component": "UserEdit",
+      "category": "users",
+      "tags": [
+        "edit",
+        "profile",
+        "update",
+        "person"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "user-switch",
+      "component": "UserSwitch",
+      "category": "users",
+      "tags": [
+        "switch",
+        "account",
+        "change",
+        "user"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "invite",
+      "component": "Invite",
+      "category": "users",
+      "tags": [
+        "invite",
+        "email",
+        "join",
+        "send"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "permissions",
+      "component": "Permissions",
+      "category": "users",
+      "tags": [
+        "access",
+        "rights",
+        "allow",
+        "deny",
+        "roles"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "admin",
+      "component": "Admin",
+      "category": "users",
+      "tags": [
+        "administrator",
+        "manage",
+        "settings",
+        "owner"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "guest",
+      "component": "Guest",
+      "category": "users",
+      "tags": [
+        "visitor",
+        "anonymous",
+        "unknown"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "profile-card",
+      "component": "ProfileCard",
+      "category": "users",
+      "tags": [
+        "contact",
+        "card",
+        "profile",
+        "details"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "id-card",
+      "component": "IdCard",
+      "category": "users",
+      "tags": [
+        "identity",
+        "nid",
+        "licence",
+        "document"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "account-verified",
+      "component": "AccountVerified",
+      "category": "users",
+      "tags": [
+        "verified",
+        "badge",
+        "tick",
+        "blue",
+        "check"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "device",
+      "component": "Device",
+      "category": "users",
+      "tags": [
+        "devices",
+        "desktop",
+        "mobile",
+        "session"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "password",
+      "component": "Password",
+      "category": "users",
+      "tags": [
+        "password",
+        "field",
+        "secret",
+        "login"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "captcha",
+      "component": "Captcha",
+      "category": "users",
+      "tags": [
+        "robot",
+        "check",
+        "human",
+        "verify",
+        "recaptcha"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "privacy",
+      "component": "Privacy",
+      "category": "users",
+      "tags": [
+        "privacy",
+        "gdpr",
+        "data",
+        "protection",
+        "lock"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "sso",
+      "component": "Sso",
+      "category": "users",
+      "tags": [
+        "single",
+        "sign",
+        "on",
+        "oauth",
+        "login",
+        "apps"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "mail",
+      "component": "Mail",
+      "category": "communication",
+      "tags": [
+        "email",
+        "envelope",
+        "message"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "mail-open",
+      "component": "MailOpen",
+      "category": "communication",
+      "tags": [
+        "email",
+        "read",
+        "opened",
+        "envelope"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "inbox",
+      "component": "Inbox",
+      "category": "communication",
+      "tags": [
+        "tray",
+        "messages",
+        "received"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "send",
+      "component": "Send",
+      "category": "communication",
+      "tags": [
+        "paper",
+        "plane",
+        "submit",
+        "message"
+      ],
+      "motion": "nudge-ur"
+    },
+    {
+      "name": "chat",
+      "component": "Chat",
+      "category": "communication",
+      "tags": [
+        "message",
+        "conversation",
+        "talk",
+        "bubble"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "chat-group",
+      "component": "ChatGroup",
+      "category": "communication",
+      "tags": [
+        "group",
+        "chat",
+        "conversation",
+        "team"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "comment",
+      "component": "Comment",
+      "category": "communication",
+      "tags": [
+        "feedback",
+        "note",
+        "reply",
+        "discussion"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "mention",
+      "component": "Mention",
+      "category": "communication",
+      "tags": [
+        "at",
+        "sign",
+        "tag",
+        "username"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "notification",
+      "component": "Notification",
+      "category": "communication",
+      "tags": [
+        "bell",
+        "alert",
+        "reminder"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "notification-off",
+      "component": "NotificationOff",
+      "category": "communication",
+      "tags": [
+        "mute",
+        "bell",
+        "silent",
+        "off"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "phone",
+      "component": "Phone",
+      "category": "communication",
+      "tags": [
+        "call",
+        "telephone",
+        "contact"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "video-call",
+      "component": "VideoCall",
+      "category": "communication",
+      "tags": [
+        "camera",
+        "meeting",
+        "zoom",
+        "call"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "megaphone",
+      "component": "Megaphone",
+      "category": "communication",
+      "tags": [
+        "announce",
+        "promote",
+        "loudspeaker"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "share",
+      "component": "Share",
+      "category": "communication",
+      "tags": [
+        "social",
+        "send",
+        "network"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "link",
+      "component": "Link",
+      "category": "communication",
+      "tags": [
+        "url",
+        "chain",
+        "hyperlink"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "reply",
+      "component": "Reply",
+      "category": "communication",
+      "tags": [
+        "respond",
+        "answer",
+        "back"
+      ],
+      "motion": "nudge-l"
+    },
+    {
+      "name": "chat-typing",
+      "component": "ChatTyping",
+      "category": "communication",
+      "tags": [
+        "typing",
+        "writing",
+        "dots",
+        "message"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "chat-unread",
+      "component": "ChatUnread",
+      "category": "communication",
+      "tags": [
+        "new",
+        "message",
+        "unread",
+        "badge"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "voice-message",
+      "component": "VoiceMessage",
+      "category": "communication",
+      "tags": [
+        "audio",
+        "voice",
+        "note",
+        "record"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "notification-badge",
+      "component": "NotificationBadge",
+      "category": "communication",
+      "tags": [
+        "bell",
+        "new",
+        "alert",
+        "unread"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "announcement",
+      "component": "Announcement",
+      "category": "communication",
+      "tags": [
+        "notice",
+        "alert",
+        "important",
+        "update"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "newsletter",
+      "component": "Newsletter",
+      "category": "communication",
+      "tags": [
+        "news",
+        "paper",
+        "email",
+        "digest"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "sms",
+      "component": "Sms",
+      "category": "communication",
+      "tags": [
+        "text",
+        "message",
+        "mobile"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "call-incoming",
+      "component": "CallIncoming",
+      "category": "communication",
+      "tags": [
+        "incoming",
+        "call",
+        "received",
+        "phone"
+      ],
+      "motion": "nudge-dl"
+    },
+    {
+      "name": "call-missed",
+      "component": "CallMissed",
+      "category": "communication",
+      "tags": [
+        "missed",
+        "call",
+        "phone"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "contact-book",
+      "component": "ContactBook",
+      "category": "communication",
+      "tags": [
+        "contacts",
+        "address",
+        "book",
+        "directory"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "support-ticket",
+      "component": "SupportTicket",
+      "category": "communication",
+      "tags": [
+        "help",
+        "desk",
+        "ticket",
+        "question",
+        "issue"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "feedback-form",
+      "component": "FeedbackForm",
+      "category": "communication",
+      "tags": [
+        "survey",
+        "review",
+        "form",
+        "rating"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "emoji-reaction",
+      "component": "EmojiReaction",
+      "category": "communication",
+      "tags": [
+        "emoji",
+        "smile",
+        "react",
+        "add"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "broadcast",
+      "component": "Broadcast",
+      "category": "communication",
+      "tags": [
+        "live",
+        "signal",
+        "radio",
+        "stream"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "file",
+      "component": "File",
+      "category": "files",
+      "tags": [
+        "document",
+        "page",
+        "blank"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-text",
+      "component": "FileText",
+      "category": "files",
+      "tags": [
+        "document",
+        "text",
+        "notes",
+        "txt"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-image",
+      "component": "FileImage",
+      "category": "files",
+      "tags": [
+        "picture",
+        "photo",
+        "jpg",
+        "png"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-pdf",
+      "component": "FilePdf",
+      "category": "files",
+      "tags": [
+        "pdf",
+        "document",
+        "acrobat"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-csv",
+      "component": "FileCsv",
+      "category": "files",
+      "tags": [
+        "csv",
+        "data",
+        "comma",
+        "export"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "folder",
+      "component": "Folder",
+      "category": "files",
+      "tags": [
+        "directory",
+        "files"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "folder-open",
+      "component": "FolderOpen",
+      "category": "files",
+      "tags": [
+        "directory",
+        "open",
+        "browse"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "upload",
+      "component": "Upload",
+      "category": "files",
+      "tags": [
+        "upload",
+        "send",
+        "import"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "download",
+      "component": "Download",
+      "category": "files",
+      "tags": [
+        "download",
+        "save",
+        "export"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "cloud-upload",
+      "component": "CloudUpload",
+      "category": "files",
+      "tags": [
+        "cloud",
+        "upload",
+        "backup"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "cloud-sync",
+      "component": "CloudSync",
+      "category": "files",
+      "tags": [
+        "sync",
+        "cloud",
+        "backup",
+        "refresh"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "image",
+      "component": "Image",
+      "category": "files",
+      "tags": [
+        "picture",
+        "photo",
+        "gallery"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "video",
+      "component": "Video",
+      "category": "files",
+      "tags": [
+        "movie",
+        "play",
+        "clip",
+        "film"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "attachment",
+      "component": "Attachment",
+      "category": "files",
+      "tags": [
+        "paperclip",
+        "attach",
+        "file"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "copy",
+      "component": "Copy",
+      "category": "files",
+      "tags": [
+        "duplicate",
+        "clipboard",
+        "clone"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "trash",
+      "component": "Trash",
+      "category": "files",
+      "tags": [
+        "delete",
+        "remove",
+        "bin"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "file-zip",
+      "component": "FileZip",
+      "category": "files",
+      "tags": [
+        "zip",
+        "archive",
+        "compressed",
+        "rar"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-doc",
+      "component": "FileDoc",
+      "category": "files",
+      "tags": [
+        "word",
+        "document",
+        "docx"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-sheet",
+      "component": "FileSheet",
+      "category": "files",
+      "tags": [
+        "excel",
+        "spreadsheet",
+        "xlsx",
+        "table"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-slide",
+      "component": "FileSlide",
+      "category": "files",
+      "tags": [
+        "powerpoint",
+        "presentation",
+        "pptx",
+        "slides"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-code",
+      "component": "FileCode",
+      "category": "files",
+      "tags": [
+        "code",
+        "source",
+        "script",
+        "html"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-audio",
+      "component": "FileAudio",
+      "category": "files",
+      "tags": [
+        "audio",
+        "music",
+        "mp3",
+        "sound"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "file-video",
+      "component": "FileVideo",
+      "category": "files",
+      "tags": [
+        "video",
+        "movie",
+        "mp4",
+        "clip"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "folder-shared",
+      "component": "FolderShared",
+      "category": "files",
+      "tags": [
+        "shared",
+        "folder",
+        "team",
+        "access"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "folder-lock",
+      "component": "FolderLock",
+      "category": "files",
+      "tags": [
+        "private",
+        "secure",
+        "folder",
+        "locked"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "archive",
+      "component": "Archive",
+      "category": "files",
+      "tags": [
+        "box",
+        "store",
+        "old",
+        "files"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cloud-download",
+      "component": "CloudDownload",
+      "category": "files",
+      "tags": [
+        "cloud",
+        "download",
+        "restore"
+      ],
+      "motion": "nudge-d"
+    },
+    {
+      "name": "cloud-offline",
+      "component": "CloudOffline",
+      "category": "files",
+      "tags": [
+        "offline",
+        "disconnected",
+        "no",
+        "sync"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "storage-drive",
+      "component": "StorageDrive",
+      "category": "files",
+      "tags": [
+        "hard",
+        "drive",
+        "disk",
+        "storage",
+        "ssd"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "version-history",
+      "component": "VersionHistory",
+      "category": "files",
+      "tags": [
+        "history",
+        "versions",
+        "revisions",
+        "restore"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "code",
+      "component": "Code",
+      "category": "developer",
+      "tags": [
+        "source",
+        "html",
+        "brackets",
+        "developer"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "terminal",
+      "component": "Terminal",
+      "category": "developer",
+      "tags": [
+        "console",
+        "shell",
+        "command",
+        "cli"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "api",
+      "component": "Api",
+      "category": "developer",
+      "tags": [
+        "interface",
+        "integration",
+        "request",
+        "response"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "api-key",
+      "component": "ApiKey",
+      "category": "developer",
+      "tags": [
+        "token",
+        "secret",
+        "key",
+        "credential"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "webhook",
+      "component": "Webhook",
+      "category": "developer",
+      "tags": [
+        "callback",
+        "event",
+        "trigger",
+        "http"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "database",
+      "component": "Database",
+      "category": "developer",
+      "tags": [
+        "storage",
+        "sql",
+        "data",
+        "db"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "server",
+      "component": "Server",
+      "category": "developer",
+      "tags": [
+        "hosting",
+        "backend",
+        "rack"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cloud",
+      "component": "Cloud",
+      "category": "developer",
+      "tags": [
+        "hosting",
+        "saas",
+        "online",
+        "weather"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "git-branch",
+      "component": "GitBranch",
+      "category": "developer",
+      "tags": [
+        "git",
+        "version",
+        "control",
+        "branch"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "git-pull-request",
+      "component": "GitPullRequest",
+      "category": "developer",
+      "tags": [
+        "pr",
+        "merge",
+        "request",
+        "review",
+        "git"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "git-commit",
+      "component": "GitCommit",
+      "category": "developer",
+      "tags": [
+        "commit",
+        "version",
+        "save",
+        "git"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "bug",
+      "component": "Bug",
+      "category": "developer",
+      "tags": [
+        "issue",
+        "error",
+        "defect"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "deploy-rocket",
+      "component": "DeployRocket",
+      "category": "developer",
+      "tags": [
+        "launch",
+        "release",
+        "ship",
+        "startup"
+      ],
+      "motion": "nudge-u"
+    },
+    {
+      "name": "feature-flag",
+      "component": "FeatureFlag",
+      "category": "developer",
+      "tags": [
+        "toggle",
+        "flag",
+        "release",
+        "rollout"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "environment",
+      "component": "Environment",
+      "category": "developer",
+      "tags": [
+        "dev",
+        "staging",
+        "production",
+        "env"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "logs",
+      "component": "Logs",
+      "category": "developer",
+      "tags": [
+        "log",
+        "output",
+        "history",
+        "events"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cpu",
+      "component": "Cpu",
+      "category": "developer",
+      "tags": [
+        "processor",
+        "chip",
+        "hardware"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "plug-integration",
+      "component": "PlugIntegration",
+      "category": "developer",
+      "tags": [
+        "plugin",
+        "connect",
+        "integration",
+        "power"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "sdk-package",
+      "component": "SdkPackage",
+      "category": "developer",
+      "tags": [
+        "sdk",
+        "library",
+        "npm",
+        "module",
+        "package"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "status-page",
+      "component": "StatusPage",
+      "category": "developer",
+      "tags": [
+        "status",
+        "uptime",
+        "health",
+        "page"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "git-merge",
+      "component": "GitMerge",
+      "category": "developer",
+      "tags": [
+        "merge",
+        "branch",
+        "combine",
+        "git"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "git-fork",
+      "component": "GitFork",
+      "category": "developer",
+      "tags": [
+        "fork",
+        "copy",
+        "repository",
+        "git"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "git-tag",
+      "component": "GitTag",
+      "category": "developer",
+      "tags": [
+        "tag",
+        "release",
+        "version",
+        "label",
+        "git"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "repository",
+      "component": "Repository",
+      "category": "developer",
+      "tags": [
+        "repo",
+        "project",
+        "source",
+        "book",
+        "git"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "code-review",
+      "component": "CodeReview",
+      "category": "developer",
+      "tags": [
+        "review",
+        "comment",
+        "pull",
+        "request"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "brackets-curly",
+      "component": "BracketsCurly",
+      "category": "developer",
+      "tags": [
+        "json",
+        "object",
+        "braces",
+        "code"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "function",
+      "component": "Function",
+      "category": "developer",
+      "tags": [
+        "fx",
+        "formula",
+        "method",
+        "math"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "variable",
+      "component": "Variable",
+      "category": "developer",
+      "tags": [
+        "var",
+        "parameter",
+        "x",
+        "value"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "regex",
+      "component": "Regex",
+      "category": "developer",
+      "tags": [
+        "regular",
+        "expression",
+        "pattern",
+        "match"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "query",
+      "component": "Query",
+      "category": "developer",
+      "tags": [
+        "sql",
+        "search",
+        "database",
+        "lookup"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "api-endpoint",
+      "component": "ApiEndpoint",
+      "category": "developer",
+      "tags": [
+        "route",
+        "url",
+        "endpoint",
+        "path"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "container",
+      "component": "Container",
+      "category": "developer",
+      "tags": [
+        "docker",
+        "image",
+        "box",
+        "deploy"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cluster",
+      "component": "Cluster",
+      "category": "developer",
+      "tags": [
+        "nodes",
+        "kubernetes",
+        "servers",
+        "group"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "load-balancer",
+      "component": "LoadBalancer",
+      "category": "developer",
+      "tags": [
+        "traffic",
+        "distribute",
+        "servers",
+        "scale"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cdn",
+      "component": "Cdn",
+      "category": "developer",
+      "tags": [
+        "edge",
+        "network",
+        "global",
+        "delivery"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "dns",
+      "component": "Dns",
+      "category": "developer",
+      "tags": [
+        "domain",
+        "records",
+        "nameserver",
+        "ip"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ssl-certificate",
+      "component": "SslCertificate",
+      "category": "developer",
+      "tags": [
+        "https",
+        "secure",
+        "certificate",
+        "tls"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "firewall",
+      "component": "Firewall",
+      "category": "developer",
+      "tags": [
+        "wall",
+        "security",
+        "protection",
+        "block"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "rate-limit",
+      "component": "RateLimit",
+      "category": "developer",
+      "tags": [
+        "throttle",
+        "limit",
+        "requests",
+        "quota",
+        "block"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "cache",
+      "component": "Cache",
+      "category": "developer",
+      "tags": [
+        "fast",
+        "memory",
+        "store",
+        "redis"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "queue",
+      "component": "Queue",
+      "category": "developer",
+      "tags": [
+        "jobs",
+        "waiting",
+        "line",
+        "tasks",
+        "order"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "cron-job",
+      "component": "CronJob",
+      "category": "developer",
+      "tags": [
+        "schedule",
+        "timer",
+        "recurring",
+        "task"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "serverless-function",
+      "component": "ServerlessFunction",
+      "category": "developer",
+      "tags": [
+        "lambda",
+        "function",
+        "edge",
+        "cloud"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "build",
+      "component": "Build",
+      "category": "developer",
+      "tags": [
+        "blocks",
+        "compile",
+        "bundle",
+        "construct"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "test-pass",
+      "component": "TestPass",
+      "category": "developer",
+      "tags": [
+        "tests",
+        "passed",
+        "green",
+        "success"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "test-fail",
+      "component": "TestFail",
+      "category": "developer",
+      "tags": [
+        "tests",
+        "failed",
+        "red",
+        "error"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ci-pipeline",
+      "component": "CiPipeline",
+      "category": "developer",
+      "tags": [
+        "continuous",
+        "integration",
+        "workflow",
+        "actions"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "rollback",
+      "component": "Rollback",
+      "category": "developer",
+      "tags": [
+        "revert",
+        "restore",
+        "previous",
+        "undo",
+        "deploy"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "version",
+      "component": "Version",
+      "category": "developer",
+      "tags": [
+        "release",
+        "semver",
+        "number"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "package-registry",
+      "component": "PackageRegistry",
+      "category": "developer",
+      "tags": [
+        "npm",
+        "registry",
+        "packages",
+        "modules"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "debug",
+      "component": "Debug",
+      "category": "developer",
+      "tags": [
+        "breakpoint",
+        "debugger",
+        "inspect"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "docs-book",
+      "component": "DocsBook",
+      "category": "developer",
+      "tags": [
+        "documentation",
+        "guide",
+        "manual",
+        "read"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "changelog",
+      "component": "Changelog",
+      "category": "developer",
+      "tags": [
+        "release",
+        "notes",
+        "updates",
+        "history"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "uptime-monitor",
+      "component": "UptimeMonitor",
+      "category": "developer",
+      "tags": [
+        "monitoring",
+        "uptime",
+        "health",
+        "heartbeat"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "seo-search",
+      "component": "SeoSearch",
+      "category": "marketing",
+      "tags": [
+        "seo",
+        "search",
+        "ranking",
+        "google"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "keyword",
+      "component": "Keyword",
+      "category": "marketing",
+      "tags": [
+        "search",
+        "term",
+        "query",
+        "text"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "backlink",
+      "component": "Backlink",
+      "category": "marketing",
+      "tags": [
+        "inbound",
+        "link",
+        "referring",
+        "domain",
+        "seo"
+      ],
+      "motion": "nudge-ur"
+    },
+    {
+      "name": "ranking",
+      "component": "Ranking",
+      "category": "marketing",
+      "tags": [
+        "trophy",
+        "position",
+        "top",
+        "winner"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "sitemap",
+      "component": "Sitemap",
+      "category": "marketing",
+      "tags": [
+        "structure",
+        "pages",
+        "hierarchy",
+        "xml"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "page-speed",
+      "component": "PageSpeed",
+      "category": "marketing",
+      "tags": [
+        "speed",
+        "performance",
+        "core",
+        "web",
+        "vitals",
+        "fast"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "traffic",
+      "component": "Traffic",
+      "category": "marketing",
+      "tags": [
+        "visits",
+        "sessions",
+        "visitors",
+        "flow"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "click",
+      "component": "Click",
+      "category": "marketing",
+      "tags": [
+        "cursor",
+        "ctr",
+        "tap",
+        "pointer"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "conversion",
+      "component": "Conversion",
+      "category": "marketing",
+      "tags": [
+        "conversion",
+        "rate",
+        "percent",
+        "goal"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "ab-test",
+      "component": "AbTest",
+      "category": "marketing",
+      "tags": [
+        "split",
+        "test",
+        "experiment",
+        "variant"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "campaign",
+      "component": "Campaign",
+      "category": "marketing",
+      "tags": [
+        "marketing",
+        "target",
+        "goal",
+        "launch"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "email-campaign",
+      "component": "EmailCampaign",
+      "category": "marketing",
+      "tags": [
+        "email",
+        "marketing",
+        "newsletter",
+        "blast"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "social-post",
+      "component": "SocialPost",
+      "category": "marketing",
+      "tags": [
+        "post",
+        "feed",
+        "social",
+        "media",
+        "content"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "audience",
+      "component": "Audience",
+      "category": "marketing",
+      "tags": [
+        "target",
+        "audience",
+        "persona",
+        "focus",
+        "users"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "landing-page",
+      "component": "LandingPage",
+      "category": "marketing",
+      "tags": [
+        "web",
+        "page",
+        "hero",
+        "website"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "lead-magnet",
+      "component": "LeadMagnet",
+      "category": "marketing",
+      "tags": [
+        "freebie",
+        "ebook",
+        "leads",
+        "opt",
+        "in"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "geo-ai-search",
+      "component": "GeoAiSearch",
+      "category": "marketing",
+      "tags": [
+        "geo",
+        "aeo",
+        "ai",
+        "overview",
+        "chatgpt",
+        "answer",
+        "engine"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "analytics-tag",
+      "component": "AnalyticsTag",
+      "category": "marketing",
+      "tags": [
+        "tracking",
+        "tag",
+        "pixel",
+        "gtm"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "content-calendar",
+      "component": "ContentCalendar",
+      "category": "marketing",
+      "tags": [
+        "editorial",
+        "plan",
+        "posts",
+        "schedule"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "brand",
+      "component": "Brand",
+      "category": "marketing",
+      "tags": [
+        "brand",
+        "identity",
+        "gem",
+        "premium",
+        "value"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "schema-markup",
+      "component": "SchemaMarkup",
+      "category": "marketing",
+      "tags": [
+        "structured",
+        "data",
+        "json",
+        "ld",
+        "rich",
+        "results"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "robots-txt",
+      "component": "RobotsTxt",
+      "category": "marketing",
+      "tags": [
+        "robots",
+        "crawler",
+        "bot",
+        "file",
+        "seo"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "canonical",
+      "component": "Canonical",
+      "category": "marketing",
+      "tags": [
+        "canonical",
+        "original",
+        "duplicate",
+        "url"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "redirect",
+      "component": "Redirect",
+      "category": "marketing",
+      "tags": [
+        "301",
+        "redirect",
+        "forward",
+        "url"
+      ],
+      "motion": "nudge-r"
+    },
+    {
+      "name": "broken-link",
+      "component": "BrokenLink",
+      "category": "marketing",
+      "tags": [
+        "404",
+        "broken",
+        "dead",
+        "link",
+        "error"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "indexing",
+      "component": "Indexing",
+      "category": "marketing",
+      "tags": [
+        "indexed",
+        "google",
+        "crawl",
+        "page"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "serp",
+      "component": "Serp",
+      "category": "marketing",
+      "tags": [
+        "search",
+        "results",
+        "page",
+        "google"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "featured-snippet",
+      "component": "FeaturedSnippet",
+      "category": "marketing",
+      "tags": [
+        "position",
+        "zero",
+        "answer",
+        "box",
+        "snippet"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "local-seo",
+      "component": "LocalSeo",
+      "category": "marketing",
+      "tags": [
+        "local",
+        "business",
+        "google",
+        "maps",
+        "gbp"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "review-request",
+      "component": "ReviewRequest",
+      "category": "marketing",
+      "tags": [
+        "ask",
+        "review",
+        "rating",
+        "email"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "utm-link",
+      "component": "UtmLink",
+      "category": "marketing",
+      "tags": [
+        "tracking",
+        "url",
+        "parameters",
+        "campaign"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "retargeting",
+      "component": "Retargeting",
+      "category": "marketing",
+      "tags": [
+        "remarketing",
+        "ads",
+        "return",
+        "visitors"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "influencer",
+      "component": "Influencer",
+      "category": "marketing",
+      "tags": [
+        "creator",
+        "celebrity",
+        "promoter",
+        "star"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "affiliate",
+      "component": "Affiliate",
+      "category": "marketing",
+      "tags": [
+        "commission",
+        "partner",
+        "earn",
+        "link"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "referral",
+      "component": "Referral",
+      "category": "marketing",
+      "tags": [
+        "refer",
+        "friend",
+        "invite",
+        "share"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "popup-form",
+      "component": "PopupForm",
+      "category": "marketing",
+      "tags": [
+        "popup",
+        "modal",
+        "signup",
+        "capture",
+        "form"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "settings",
+      "component": "Settings",
+      "category": "status",
+      "tags": [
+        "gear",
+        "cog",
+        "preferences",
+        "options"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "sliders",
+      "component": "Sliders",
+      "category": "status",
+      "tags": [
+        "adjust",
+        "controls",
+        "filters",
+        "tune"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "edit",
+      "component": "Edit",
+      "category": "status",
+      "tags": [
+        "pencil",
+        "write",
+        "change",
+        "modify"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "save",
+      "component": "Save",
+      "category": "status",
+      "tags": [
+        "floppy",
+        "disk",
+        "store",
+        "keep"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "refresh",
+      "component": "Refresh",
+      "category": "status",
+      "tags": [
+        "reload",
+        "sync",
+        "update"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "info",
+      "component": "Info",
+      "category": "status",
+      "tags": [
+        "information",
+        "about",
+        "details"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "help",
+      "component": "Help",
+      "category": "status",
+      "tags": [
+        "question",
+        "support",
+        "faq"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "warning",
+      "component": "Warning",
+      "category": "status",
+      "tags": [
+        "alert",
+        "caution",
+        "attention"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "error",
+      "component": "Error",
+      "category": "status",
+      "tags": [
+        "fail",
+        "cancel",
+        "wrong"
+      ],
+      "motion": "wiggle"
+    },
+    {
+      "name": "success",
+      "component": "Success",
+      "category": "status",
+      "tags": [
+        "done",
+        "check",
+        "ok",
+        "complete"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "loading",
+      "component": "Loading",
+      "category": "status",
+      "tags": [
+        "spinner",
+        "wait",
+        "progress",
+        "busy"
+      ],
+      "motion": "spin"
+    },
+    {
+      "name": "eye",
+      "component": "Eye",
+      "category": "status",
+      "tags": [
+        "view",
+        "show",
+        "visible",
+        "preview"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "eye-off",
+      "component": "EyeOff",
+      "category": "status",
+      "tags": [
+        "hide",
+        "hidden",
+        "invisible"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "star",
+      "component": "Star",
+      "category": "status",
+      "tags": [
+        "favourite",
+        "rating",
+        "like"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "heart",
+      "component": "Heart",
+      "category": "status",
+      "tags": [
+        "love",
+        "like",
+        "favourite"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "bookmark",
+      "component": "Bookmark",
+      "category": "status",
+      "tags": [
+        "save",
+        "later",
+        "mark"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "bold",
+      "component": "Bold",
+      "category": "media",
+      "tags": [
+        "text",
+        "strong",
+        "format"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "italic",
+      "component": "Italic",
+      "category": "media",
+      "tags": [
+        "text",
+        "slant",
+        "format"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "underline",
+      "component": "Underline",
+      "category": "media",
+      "tags": [
+        "text",
+        "format",
+        "line"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "strikethrough",
+      "component": "Strikethrough",
+      "category": "media",
+      "tags": [
+        "text",
+        "strike",
+        "delete",
+        "format"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "heading",
+      "component": "Heading",
+      "category": "media",
+      "tags": [
+        "title",
+        "h1",
+        "text"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "align-left",
+      "component": "AlignLeft",
+      "category": "media",
+      "tags": [
+        "text",
+        "paragraph",
+        "left"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "align-center",
+      "component": "AlignCenter",
+      "category": "media",
+      "tags": [
+        "text",
+        "paragraph",
+        "centre"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "align-right",
+      "component": "AlignRight",
+      "category": "media",
+      "tags": [
+        "text",
+        "paragraph",
+        "right"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "list-bullet",
+      "component": "ListBullet",
+      "category": "media",
+      "tags": [
+        "unordered",
+        "list",
+        "bullets"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "list-number",
+      "component": "ListNumber",
+      "category": "media",
+      "tags": [
+        "ordered",
+        "list",
+        "numbers",
+        "steps"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "quote",
+      "component": "Quote",
+      "category": "media",
+      "tags": [
+        "blockquote",
+        "citation",
+        "testimonial"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "code-block",
+      "component": "CodeBlock",
+      "category": "media",
+      "tags": [
+        "code",
+        "snippet",
+        "pre",
+        "editor"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "table-insert",
+      "component": "TableInsert",
+      "category": "media",
+      "tags": [
+        "add",
+        "table",
+        "grid",
+        "insert"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "text-color",
+      "component": "TextColor",
+      "category": "media",
+      "tags": [
+        "font",
+        "colour",
+        "letter"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "highlight",
+      "component": "Highlight",
+      "category": "media",
+      "tags": [
+        "marker",
+        "highlighter",
+        "mark"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "font",
+      "component": "Font",
+      "category": "media",
+      "tags": [
+        "typeface",
+        "typography",
+        "text"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "image-crop",
+      "component": "ImageCrop",
+      "category": "media",
+      "tags": [
+        "crop",
+        "trim",
+        "resize",
+        "photo"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "image-rotate",
+      "component": "ImageRotate",
+      "category": "media",
+      "tags": [
+        "rotate",
+        "turn",
+        "photo"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "color-picker",
+      "component": "ColorPicker",
+      "category": "media",
+      "tags": [
+        "palette",
+        "colours",
+        "paint"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "eyedropper",
+      "component": "Eyedropper",
+      "category": "media",
+      "tags": [
+        "pick",
+        "colour",
+        "sample",
+        "dropper"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "pen-tool",
+      "component": "PenTool",
+      "category": "media",
+      "tags": [
+        "vector",
+        "bezier",
+        "path",
+        "design"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "brush",
+      "component": "Brush",
+      "category": "media",
+      "tags": [
+        "paint",
+        "draw",
+        "art"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "eraser",
+      "component": "Eraser",
+      "category": "media",
+      "tags": [
+        "erase",
+        "clear",
+        "remove",
+        "rubber"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "layers",
+      "component": "Layers",
+      "category": "media",
+      "tags": [
+        "stack",
+        "levels",
+        "design",
+        "arrange"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "shapes",
+      "component": "Shapes",
+      "category": "media",
+      "tags": [
+        "geometry",
+        "circle",
+        "square",
+        "triangle"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "play",
+      "component": "Play",
+      "category": "media",
+      "tags": [
+        "start",
+        "video",
+        "audio",
+        "run"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "pause",
+      "component": "Pause",
+      "category": "media",
+      "tags": [
+        "hold",
+        "wait",
+        "media"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "stop",
+      "component": "Stop",
+      "category": "media",
+      "tags": [
+        "end",
+        "halt",
+        "media"
+      ],
+      "motion": "pop"
+    },
+    {
+      "name": "volume",
+      "component": "Volume",
+      "category": "media",
+      "tags": [
+        "sound",
+        "speaker",
+        "audio"
+      ],
+      "motion": "pulse"
+    },
+    {
+      "name": "microphone",
+      "component": "Microphone",
+      "category": "media",
+      "tags": [
+        "mic",
+        "record",
+        "voice",
+        "audio"
+      ],
+      "motion": "pulse"
+    }
+  ]
+}

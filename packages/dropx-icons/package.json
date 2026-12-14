@@ -1,0 +1,75 @@
+{
+  "name": "dropx-icons",
+  "version": "0.1.0",
+  "description": "500 free icons in outline, solid and duotone, with a React package, soft hover motion and plain SVG files. By DataDropX.",
+  "license": "MIT",
+  "author": "DataDropX (https://datadropx.net)",
+  "homepage": "https://github.com/datadropeX/dropx-icons#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/datadropeX/dropx-icons.git",
+    "directory": "packages/dropx-icons"
+  },
+  "bugs": {
+    "url": "https://github.com/datadropeX/dropx-icons/issues"
+  },
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./icons.json": "./svg/icons.json",
+    "./svg/*": "./svg/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "icons",
+    "svg",
+    "react",
+    "icon-pack",
+    "duotone",
+    "outline",
+    "solid",
+    "animated-icons",
+    "ecommerce-icons",
+    "ai-icons",
+    "bkash",
+    "taka"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup && node scripts/copy-css.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node test/smoke.mjs"
+  }
+}

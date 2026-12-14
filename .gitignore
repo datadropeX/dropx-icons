@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+dist
+sheets
+*.tsbuildinfo
+.DS_Store
+packages/dropx-icons/svg
+packages/dropx-icons/src/generated
+site/next-env.d.ts
+.turbo
+.vercel
+*.tgz
+.env*
+PUBLISH.md
