@@ -1,8 +1,13 @@
 /**
- * Visitor counts with Google Analytics. Nothing loads without an ID in NEXT_PUBLIC_GA_ID
- * and a yes in the cookie notice.
+ * Visitor counts with Google Analytics. Nothing loads without a yes in the cookie notice.
+ * The ID is public. It only counts on our own address, so previews and copies of this repo
+ * stay out of the numbers. Running a copy? Set your own ID in NEXT_PUBLIC_GA_ID.
  */
-export const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? '';
+const OWN_ID = process.env.NEXT_PUBLIC_GA_ID;
+export const GA_ID = OWN_ID || 'G-LXP5JBR19Y';
+
+/** Is this address counted at all? Browser only. */
+export const countsHere = () => !!OWN_ID || location.hostname === 'icon.datadropx.net';
 
 const KEY = 'dx-consent';
 /** Fired by "Cookie settings". */
@@ -40,7 +45,7 @@ export function saveConsent(answer: Answer) {
 }
 
 export function startAnalytics() {
-  if (!GA_ID) return;
+  if (!countsHere()) return;
   window[`ga-disable-${GA_ID}`] = false;
   if (window.gtag) return;
   window.dataLayer = window.dataLayer ?? [];
@@ -57,7 +62,7 @@ export function startAnalytics() {
 }
 
 function stopAnalytics() {
-  if (!GA_ID) return;
+  if (!countsHere()) return;
   window[`ga-disable-${GA_ID}`] = true;
   const host = location.hostname.split('.');
   const names = document.cookie.split(';').map((c) => c.split('=')[0].trim());
@@ -70,7 +75,7 @@ function stopAnalytics() {
 
 /** Counts something people do, like copying an install command. Does nothing without a yes. */
 export function track(event: string, details: Record<string, string> = {}) {
-  if (GA_ID && readConsent() === 'yes') window.gtag?.('event', event, details);
+  if (countsHere() && readConsent() === 'yes') window.gtag?.('event', event, details);
 }
 
 /**

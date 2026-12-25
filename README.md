@@ -109,9 +109,9 @@ Icons are drawn in code in `icons/*.mjs`, one file per category. Each shape has 
 
 ## Visitor counts on the site
 
-The showcase site can count visits with Google Analytics. The npm package itself sends nothing. Google loads only when an ID is set and the visitor says yes in the cookie notice.
+The npm package itself sends nothing. The showcase site loads Google Analytics only on `icon.datadropx.net`, and only when the visitor says yes in the cookie notice. Previews and copies of this repo are not counted.
 
-Set `NEXT_PUBLIC_GA_ID` (like `G-XXXXXXXXXX`) in `site/.env.local`, or under Environment Variables on Vercel, then build again. Without an ID there is no notice and no cookie.
+Running your own copy of the site? Set `NEXT_PUBLIC_GA_ID` to your own ID, then build again.
 
 | Event | Sent when | Details |
 | --- | --- | --- |

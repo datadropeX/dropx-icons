@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { CookieSettings } from '@/components/CookieNotice';
 import { Logo } from '@/components/Logo';
-import { GA_ID } from '@/lib/analytics';
 
 export const metadata: Metadata = {
   title: 'Privacy and cookies · DropX Icons',
@@ -27,25 +26,19 @@ export default function PrivacyPage() {
       </ul>
 
       <h2>Visitor counts</h2>
-      {GA_ID ? (
-        <>
-          <p>
-            If you say yes, Google Analytics counts your visit. It sets two cookies, <code>_ga</code> and <code>_ga_*</code>, that last
-            up to two years and tell a returning visitor from a new one.
-          </p>
-          <p>
-            It tells us which pages are opened, which site you came from, which icon or install command is copied or downloaded, the
-            country, and the kind of device. Ad features are off.
-          </p>
-          <p>
-            When an icon search finds nothing, the search words are sent too, so we know which icons to draw next. Long searches and
-            anything that looks like an email, a link or a phone number are left out. Searches that find icons are not sent.
-          </p>
-          <p>If you say no, or have not answered, nothing from Google loads.</p>
-        </>
-      ) : (
-        <p>Off. This site loads no analytics and sets no cookies.</p>
-      )}
+      <p>
+        If you say yes, Google Analytics counts your visit. It sets two cookies, <code>_ga</code> and <code>_ga_*</code>, that last
+        up to two years and tell a returning visitor from a new one.
+      </p>
+      <p>
+        It tells us which pages are opened, which site you came from, which icon or install command is copied or downloaded, the
+        country, and the kind of device. Ad features are off.
+      </p>
+      <p>
+        When an icon search finds nothing, the search words are sent too, so we know which icons to draw next. Long searches and
+        anything that looks like an email, a link or a phone number are left out. Searches that find icons are not sent.
+      </p>
+      <p>If you say no, or have not answered, nothing from Google loads.</p>
       <CookieSettings className="btn btn-soft btn-sm" />
 
       <h2>In your own project</h2>
