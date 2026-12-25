@@ -3,6 +3,7 @@ import { GeistSans } from 'geist/font/sans';
 import { GeistMono } from 'geist/font/mono';
 import 'dropx-icons/styles.css';
 import './globals.css';
+import { CookieNotice } from '@/components/CookieNotice';
 
 export const metadata: Metadata = {
   title: 'DropX Icons: free icons that move, for React and SVG',
@@ -26,7 +27,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <CookieNotice />
+      </body>
     </html>
   );
 }

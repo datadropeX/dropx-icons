@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { toSvg, type IconStyle } from 'dropx-icons';
+import { track } from '@/lib/analytics';
 import { hoverSound } from '@/lib/prefs';
 
 const INSTALL = 'npm i dropx-icons';
@@ -17,6 +18,7 @@ export default function Hero({ count, categories }: { count: number; categories:
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(INSTALL);
+      track('copy', { kind: 'install', item: 'hero' });
       setCopied(true);
       setTimeout(() => setCopied(false), 1600);
     } catch {}

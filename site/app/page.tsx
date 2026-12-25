@@ -4,6 +4,7 @@ import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Explorer from '@/components/Explorer';
 import Install from '@/components/Install';
+import { CookieSettings } from '@/components/CookieNotice';
 import { Logo } from '@/components/Logo';
 
 export default function Home() {
@@ -23,7 +24,11 @@ export default function Home() {
               DropX Icons is free and open source under the MIT licence. No paid plan and no email sign-up. Made by DataDropX.
             </p>
           </div>
-          <p className="foot-small">© 2026 DataDropX · MIT licence</p>
+          <div className="foot-links">
+            <a href="/privacy">Privacy</a>
+            <CookieSettings />
+            <p className="foot-small">© 2026 DataDropX · MIT licence</p>
+          </div>
         </div>
       </footer>
     </>

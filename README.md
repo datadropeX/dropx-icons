@@ -107,6 +107,20 @@ npm run build             # package and showcase site (site/out)
 
 Icons are drawn in code in `icons/*.mjs`, one file per category. Each shape has a role that decides how it looks in each style: `b` body (filled in solid, tinted in duotone), `d` detail (cut out of the body in solid), `s` stroke only, `f` filled dot, `k` knockout gap. See `scripts/lib/dsl.mjs` and `scripts/lib/render.mjs`.
 
+## Visitor counts on the site
+
+The showcase site can count visits with Google Analytics. The npm package itself sends nothing. Google loads only when an ID is set and the visitor says yes in the cookie notice.
+
+Set `NEXT_PUBLIC_GA_ID` (like `G-XXXXXXXXXX`) in `site/.env.local`, or under Environment Variables on Vercel, then build again. Without an ID there is no notice and no cookie.
+
+| Event | Sent when | Details |
+| --- | --- | --- |
+| `copy` | Code is copied | `kind` (`install`, `react`, `svg`, `tailwind`, `cdn`), `item`, `style` |
+| `svg_download` | An SVG is downloaded | `item`, `style` |
+| `search_none` | A search finds no icon | `term` |
+
+To see `kind`, `item`, `style` and `term` in reports, add them as event-scoped custom dimensions in Google Analytics. The code is in `site/lib/analytics.ts`.
+
 ## Licence
 
 MIT, © DataDropX. Free for personal and commercial use.

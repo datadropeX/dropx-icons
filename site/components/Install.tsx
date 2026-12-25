@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { toSvg } from 'dropx-icons';
+import { track } from '@/lib/analytics';
 
 const TABS: { id: string; label: string; text: string; code: string }[] = [
   {
@@ -64,6 +65,7 @@ export default function Install() {
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(t.code);
+      track('copy', { kind: 'install', item: `guide-${t.id}` });
       setCopied(true);
       setTimeout(() => setCopied(false), 1400);
     } catch {}

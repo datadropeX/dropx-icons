@@ -2,6 +2,7 @@
 
 import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { categories, icons, toSvg, type IconMeta, type IconStyle } from 'dropx-icons';
+import { safeTerm, track } from '@/lib/analytics';
 import { hoverSound, setSound, usePrefs } from '@/lib/prefs';
 
 type Settings = {
@@ -73,6 +74,14 @@ export default function Explorer() {
       .filter((g) => g.items.length);
   }, [q, cat]);
   const total = groups.reduce((n, g) => n + g.items.length, 0);
+
+  // A search that finds nothing in any category is a wish for a new icon. Waits until typing stops.
+  useEffect(() => {
+    const term = safeTerm(q);
+    if (!term || total || cat !== 'all') return;
+    const timer = setTimeout(() => track('search_none', { term }), 1500);
+    return () => clearTimeout(timer);
+  }, [q, total, cat]);
 
   // Grid previews stay at 24px so the grid keeps its rhythm; the side panel shows the chosen size.
   const markup = useMemo(() => {
@@ -211,6 +220,7 @@ function Panel({ icon, s, open, onClose }: { icon: IconMeta; s: Settings; open: 
   const copy = async (label: string, text: string) => {
     try {
       await navigator.clipboard.writeText(text);
+      track('copy', { kind: label.toLowerCase(), item: icon.name, style: s.variant });
       setCopied(label);
       setTimeout(() => setCopied(''), 1400);
     } catch {
@@ -224,6 +234,7 @@ function Panel({ icon, s, open, onClose }: { icon: IconMeta; s: Settings; open: 
     a.download = `${icon.name}-${s.variant}.svg`;
     a.click();
     URL.revokeObjectURL(url);
+    track('svg_download', { item: icon.name, style: s.variant });
   };
 
   return (
